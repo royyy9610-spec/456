@@ -11,7 +11,7 @@ int main() {
     else if (i % 3 == 2)
                 cout << "--";
     else
-    cout << "*";
+    cout << "***";
         }
         cout << endl;
     }
