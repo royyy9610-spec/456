@@ -12,9 +12,9 @@ int main() {
             cout << "DRAW" << endl;
         else if ((t == 1 && a > b) ||
                  (t == -1 && a < b))
-            cout << "A" << endl;
+            cout << "A WIN" << endl;
         else
-            cout << "B" << endl;
+            cout << "B WIN" << endl;
     }
     return 0;
 }
